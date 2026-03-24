@@ -1,0 +1,35 @@
+[project]
+name = "0xcast-token"
+description = "OXC Token - Governance and utility token for 0xCast prediction markets"
+authors = ["0xCast Team"]
+telemetry = false
+cache_dir = "./.cache"
+
+[contracts.oxc-token]
+path = "contracts/oxc-token.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.oxc-staking]
+path = "contracts/oxc-staking.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.oxc-governance]
+path = "contracts/oxc-governance.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.oxc-vesting]
+path = "contracts/oxc-vesting.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.oxc-treasury]
+path = "contracts/oxc-treasury.clar"
+clarity_version = 2
+epoch = 2.5
+
+[repl.analysis]
+passes = ["check_checker"]
+check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
